@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "GiK229-labb1/1.0.0": {
+        "runtime": {
+          "GiK229-labb1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GiK229-labb1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

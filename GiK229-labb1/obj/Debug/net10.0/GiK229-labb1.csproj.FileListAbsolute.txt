@@ -1,0 +1,14 @@
+/Users/yasin19/Labb/GiK229/GiK229-labb1/bin/Debug/net10.0/GiK229-labb1
+/Users/yasin19/Labb/GiK229/GiK229-labb1/bin/Debug/net10.0/GiK229-labb1.deps.json
+/Users/yasin19/Labb/GiK229/GiK229-labb1/bin/Debug/net10.0/GiK229-labb1.runtimeconfig.json
+/Users/yasin19/Labb/GiK229/GiK229-labb1/bin/Debug/net10.0/GiK229-labb1.dll
+/Users/yasin19/Labb/GiK229/GiK229-labb1/bin/Debug/net10.0/GiK229-labb1.pdb
+/Users/yasin19/Labb/GiK229/GiK229-labb1/obj/Debug/net10.0/GiK229-labb1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yasin19/Labb/GiK229/GiK229-labb1/obj/Debug/net10.0/GiK229-labb1.AssemblyInfoInputs.cache
+/Users/yasin19/Labb/GiK229/GiK229-labb1/obj/Debug/net10.0/GiK229-labb1.AssemblyInfo.cs
+/Users/yasin19/Labb/GiK229/GiK229-labb1/obj/Debug/net10.0/GiK229-labb1.csproj.CoreCompileInputs.cache
+/Users/yasin19/Labb/GiK229/GiK229-labb1/obj/Debug/net10.0/GiK229-labb1.dll
+/Users/yasin19/Labb/GiK229/GiK229-labb1/obj/Debug/net10.0/refint/GiK229-labb1.dll
+/Users/yasin19/Labb/GiK229/GiK229-labb1/obj/Debug/net10.0/GiK229-labb1.pdb
+/Users/yasin19/Labb/GiK229/GiK229-labb1/obj/Debug/net10.0/GiK229-labb1.genruntimeconfig.cache
+/Users/yasin19/Labb/GiK229/GiK229-labb1/obj/Debug/net10.0/ref/GiK229-labb1.dll
